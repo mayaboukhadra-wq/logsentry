@@ -52,3 +52,8 @@ this line is corrupted and should be skipped
 2026-12-14 11:40:44 | user=judy | ip=192.168.1.19 | status=SUCCESS
 2026-12-14 11:48:21 | user=bob | ip=192.168.1.11 | status=SUCCESS
 2026-12-14 11:55:59 | user=carol | ip=192.168.1.12 | status=SUCCESS
+2026-12-14 10:00:15 | user=oscar | ip=192.168.1.70 | status=FAILED
+2026-12-14 10:15:42 | user=oscar | ip=192.168.1.70 | status=FAILED
+2026-12-14 10:30:08 | user=oscar | ip=192.168.1.70 | status=FAILED
+2026-12-14 10:45:51 | user=oscar | ip=192.168.1.70 | status=FAILED
+2026-12-14 11:00:20 | user=oscar | ip=192.168.1.70 | status=FAILED
